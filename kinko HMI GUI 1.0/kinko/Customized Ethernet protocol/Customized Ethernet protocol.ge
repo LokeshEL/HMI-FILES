@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="gb2312"?>
+<ge Byname="Customized Ethernet protocol" PLCName="Customized Ethernet protocol" Protocal="Customized Ethernet protocol" type="PLC" Version="0.02" ID="413" logo="plc.ico">
+	<DefaultImage URL="plc.vg"/>
+	<SupportPLC>		
+		<PLC>Modbus Compatible External Device</PLC>		                    	
+	</SupportPLC>
+	<StationNumber>
+		<Max>255</Max>
+		<Min>0</Min>
+		<Default>1</Default>
+	</StationNumber>
+	<Droit DefaultID="413" Position="Slave"/>
+	<Ethernet>
+		<IP SystemID="0">
+			<DefaultParam>
+				<Type>TCP</Type>
+				<IPAddress>192.168.0.2</IPAddress>
+				<SubAddress>255.255.255.0</SubAddress>
+				<MACAddress>FF.FF.FF.FF.FF.FF</MACAddress>
+				<GateWay>192.168.0.1</GateWay>
+				<DNS1>255.255.255.255</DNS1>
+				<DNS2>255.255.255.255</DNS2>
+				<Port>502</Port>
+			</DefaultParam>
+			<RecommendParam>
+				<Type>TCP</Type>
+				<IPAddress>192.168.0.2</IPAddress>
+				<SubAddress>255.255.255.0</SubAddress>
+				<MACAddress>FF.FF.FF.FF.FF.FF</MACAddress>
+				<GateWay>192.168.0.1</GateWay>
+				<DNS1>255.255.255.255</DNS1>
+				<DNS2>255.255.255.255</DNS2>
+				<Port>502</Port>
+			</RecommendParam>
+			<StationNo>0</StationNo>
+			<ProtocolTimeout1>3</ProtocolTimeout1>
+			<ProtocolTimeout2>3</ProtocolTimeout2>
+			<PLCResponceTimeout>1</PLCResponceTimeout>
+			<PackegMaxWord>16</PackegMaxWord>
+			<PackegMaxBit>64</PackegMaxBit>
+			<WordsBrokeInterval>2</WordsBrokeInterval>
+			<BitsBrokeInterval>8</BitsBrokeInterval>
+		</IP>
+	</Ethernet>
+	<REG_ADDRs>
+	</REG_ADDRs>
+</ge>
